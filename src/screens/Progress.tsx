@@ -1,4 +1,5 @@
 import { useMemo, useState, type PointerEvent } from 'react';
+import { TAP } from '../lib/device';
 import { plan, planWeek, type Pos } from '../lib/plan';
 import { dayStates, firstActivity, fullGtg, isSession, planDaysCompleted, streaks, windowStats, type DayState } from '../lib/progress';
 import { addDays, goalKey, shortDate, type Completion, type GoalTicks, type GtgLog, type TestEntry } from '../lib/storage';
@@ -24,42 +25,50 @@ export function Progress({ pos, log, gtg, tests, ticks, today, onToggleGoal }: P
   const gtgSlots = Object.values(gtg).reduce((n, d) => n + d.done.length, 0);
 
   return (
-    <div className="screen">
+    <div className="screen progress-screen">
       <h2 className="day-title">Progress</h2>
 
-      <section className="pcard">
-        <span className="eyebrow">Now at</span>
-        <div className="p-pos">Month {pos.month} · Week {pos.week} · Day {pos.day}</div>
-        <Meter value={daysDone} max={TOTAL_DAYS} />
-        <div className="meter-caption">
-          <span><b>{daysDone}</b> of {TOTAL_DAYS} plan days completed</span>
-          <span>{Math.round((daysDone / TOTAL_DAYS) * 100)}%</span>
-        </div>
-        <div className="tiles">
-          <Tile label="Sessions completed" value={log.filter(isSession).length} />
-          <Tile label="GTG slots done" value={gtgSlots} />
-        </div>
-      </section>
+      <div className="p-grid">
+        <div className="p-col">
+          <section className="pcard">
+            <span className="eyebrow">Now at</span>
+            <div className="p-pos">Month {pos.month} · Week {pos.week} · Day {pos.day}</div>
+            <Meter value={daysDone} max={TOTAL_DAYS} />
+            <div className="meter-caption">
+              <span><b>{daysDone}</b> of {TOTAL_DAYS} plan days completed</span>
+              <span>{Math.round((daysDone / TOTAL_DAYS) * 100)}%</span>
+            </div>
+            <div className="tiles">
+              <Tile label="Sessions completed" value={log.filter(isSession).length} />
+              <Tile label="GTG slots done" value={gtgSlots} />
+            </div>
+          </section>
 
-      <TotalsSection log={log} gtg={gtg} />
+          <TotalsSection log={log} gtg={gtg} />
+        </div>
 
-      <h3 className="section-title">Momentum</h3>
-      <div className="tiles">
-        <Tile label="Current streak" value={current} unit={current === 1 ? 'day' : 'days'} />
-        <Tile label="Longest streak" value={longest} unit={longest === 1 ? 'day' : 'days'} />
+        <div className="p-col">
+          <h3 className="section-title">Momentum</h3>
+          <div className="tiles">
+            <Tile label="Current streak" value={current} unit={current === 1 ? 'day' : 'days'} />
+            <Tile label="Longest streak" value={longest} unit={longest === 1 ? 'day' : 'days'} />
+          </div>
+          <section className="pcard">
+            <Ratio label="Last 7 days" stats={windowStats(log, start, today, 7)} />
+            <Ratio label="Last 28 days" stats={windowStats(log, start, today, 28)} />
+            <p className="muted small">Planned is 6 sessions per 7 days, counted from your first logged day.</p>
+          </section>
+          <Heatmap states={states} log={log} gtg={gtg} today={today} />
+
+          <h3 className="section-title">Goals</h3>
+          <Goals month={pos.month} ticks={ticks} onToggle={onToggleGoal} />
+        </div>
       </div>
-      <section className="pcard">
-        <Ratio label="Last 7 days" stats={windowStats(log, start, today, 7)} />
-        <Ratio label="Last 28 days" stats={windowStats(log, start, today, 28)} />
-        <p className="muted small">Planned is 6 sessions per 7 days, counted from your first logged day.</p>
-      </section>
-      <Heatmap states={states} log={log} gtg={gtg} today={today} />
-
-      <h3 className="section-title">Goals</h3>
-      <Goals month={pos.month} ticks={ticks} onToggle={onToggleGoal} />
 
       <h3 className="section-title">Test results</h3>
-      {METRICS.map((m) => <MetricCard key={m.key} metric={m} tests={tests} />)}
+      <div className="metric-grid">
+        {METRICS.map((m) => <MetricCard key={m.key} metric={m} tests={tests} />)}
+      </div>
     </div>
   );
 }
@@ -175,6 +184,7 @@ function Heatmap({ states, log, gtg, today }: { states: Map<string, DayState>; l
                   className={`hm-cell ${state}${d === today ? ' today' : ''}${d === selected ? ' sel' : ''}`}
                   aria-label={`${shortDate(d)}: ${STATE_TEXT[state]}`}
                   onClick={() => setSelected(d)}
+                  onPointerEnter={(e) => e.pointerType === 'mouse' && setSelected(d)}
                 >
                   {Number(d.slice(8))}
                 </button>
@@ -183,7 +193,7 @@ function Heatmap({ states, log, gtg, today }: { states: Map<string, DayState>; l
           </div>
         ))}
       </div>
-      <p className="hm-detail">{selected ? detail(selected) : 'Tap a day for details.'}</p>
+      <p className="hm-detail">{selected ? detail(selected) : `${TAP} a day for details.`}</p>
       <div className="legend">
         <span><i className="hm-key session" />Session</span>
         <span><i className="hm-key gtg" />GTG only, all slots</span>
@@ -269,7 +279,7 @@ function MetricCard({ metric, tests }: { metric: Metric; tests: TestEntry[] }) {
   const deltaText = delta === 0 ? 'No change' : `${delta > 0 ? '+' : '−'}${Math.abs(delta)}${metric.outOf10 ? '' : ' cm'}`;
   const readout = active !== null && points[active]
     ? `Week ${points[active].week}: ${fmt(points[active].v)}`
-    : points.length > 1 ? 'Tap the chart for values' : 'One test so far';
+    : points.length > 1 ? `${TAP} the chart for values` : 'One test so far';
 
   return (
     <section className="pcard metric">
@@ -345,7 +355,7 @@ function LineChart({ values, weeks, max, label, active, onActive }: ChartProps) 
       role="img"
       aria-label={`${label} by plan week, from ${values[0]} to ${values[n - 1]}`}
       onPointerDown={pick}
-      onPointerMove={(e) => e.buttons && pick(e)}
+      onPointerMove={(e) => (e.buttons || e.pointerType === 'mouse') && pick(e)}
     >
       {ticks.map((t) => (
         <g key={t}>

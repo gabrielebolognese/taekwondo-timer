@@ -1346,3 +1346,348 @@ h2 {
 
 .switch[aria-checked='true'] { background: var(--ok); }
 .switch[aria-checked='true']::after { transform: translateX(20px); }
+
+/* ---------- keyboard and mouse ---------- */
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.sheet:focus { outline: none; }
+
+kbd {
+  display: inline-block;
+  min-width: 24px;
+  padding: 1px 6px;
+  border: 1px solid var(--line);
+  border-bottom-width: 2px;
+  border-radius: 6px;
+  background: var(--surface-2);
+  color: var(--text);
+  font: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  text-align: center;
+  white-space: nowrap;
+}
+
+@media (hover: hover) {
+  .primary:hover:not(:disabled) { filter: brightness(1.08); }
+  .secondary:hover:not(:disabled) { background: #2f2f33; }
+  .ghost:hover:not(:disabled) { background: var(--surface); border-color: #3c3c42; }
+  .icon-btn:hover { color: var(--text); }
+  .icon-btn.text:hover { color: var(--accent); filter: brightness(1.15); }
+  .link-btn:hover:not(:disabled) { color: var(--text); }
+  .tabs button:hover { color: var(--text); }
+  .tabs button.on:hover { color: var(--accent); }
+  .pos-btn:hover .pos-change { background: var(--surface); }
+  .rules summary:hover { color: var(--accent); }
+  .ex-row:hover .ex-row-name { color: var(--text); text-decoration: underline; text-underline-offset: 3px; }
+  .slot:not(.next):hover { border-color: var(--line); }
+  .check:hover:not(.on)::after { border-color: var(--text); }
+  .test-row:hover { background: #1c1c1f; }
+  .goal:hover .tick { border-color: var(--text); }
+  .goal.on:hover .tick { border-color: var(--ok); }
+}
+
+/* ---------- phone: wrappers that only arrange the computer layout ---------- */
+
+@media (max-width: 959.98px) {
+  .home-main,
+  .home-side,
+  .runner-main,
+  .runner-side,
+  .p-grid,
+  .p-col { display: contents; }
+
+  .desk-only,
+  .brand,
+  .tab-label { display: none; }
+}
+
+/* ---------- computer ---------- */
+
+@media (min-width: 960px) {
+  :root { --rail-w: 220px; }
+
+  .mobile-only { display: none; }
+
+  /* Sidebar instead of the bottom tab bar. */
+  .app { padding-left: var(--rail-w); }
+
+  .tabs {
+    top: 0;
+    right: auto;
+    bottom: 0;
+    width: var(--rail-w);
+    height: auto;
+    flex-direction: column;
+    gap: 4px;
+    padding: 22px 12px;
+    background: var(--surface);
+    border-top: 0;
+    border-right: 1px solid var(--line);
+  }
+
+  .brand {
+    padding: 2px 14px 22px;
+    font-size: 19px;
+    font-weight: 800;
+    letter-spacing: -0.01em;
+  }
+
+  .tabs button {
+    flex: none;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    min-height: 48px;
+    padding: 0 14px;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    text-align: left;
+  }
+
+  .tabs button.on { background: var(--surface-2); }
+  .tab-icon svg { width: 24px; height: 24px; }
+  .tab-badge { border-color: var(--surface); }
+
+  .screen {
+    max-width: 1180px;
+    padding: 40px 48px 64px;
+  }
+
+  .day-title { font-size: 30px; }
+  .note { font-size: 16px; }
+
+  /* Sheets open in the middle of the screen. */
+  .sheet-backdrop {
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+  }
+
+  .sheet {
+    max-width: 520px;
+    max-height: calc(100dvh - 48px);
+    padding: 22px 24px 24px;
+    border-radius: 22px;
+  }
+
+  /* Train: the day's plan on the left, actions on the right. */
+  .home {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 360px;
+    gap: 0 48px;
+    align-items: start;
+  }
+
+  .home .pos-day { font-size: 66px; }
+  .plan-list li { padding: 14px 0; }
+  .plan-list .name { font-size: 17px; }
+  .plan-list .do { font-size: 15px; }
+
+  .home-side {
+    position: sticky;
+    top: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .home-side .dock {
+    position: static;
+    padding: 18px;
+    background: var(--surface);
+    border-radius: 18px;
+  }
+
+  .home-side .dock > * { max-width: none; }
+  .home-side .dock-split { flex-direction: column-reverse; }
+  .home-side .dock-split .primary { flex: none; }
+
+  .home-side .secondary.dock-secondary {
+    flex: none;
+    min-height: 52px;
+    border-radius: 14px;
+  }
+
+  .home-side .secondary.wide,
+  .home-side .rules { margin: 0; }
+  .home-side .link-btn { margin: 0 auto; }
+
+  /* GTG and tests: two columns of cards. */
+  .gtg-screen .slots,
+  .tests {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .slot-text { font-size: 15px; }
+  .tests-actions { max-width: 440px; }
+
+  /* Progress: two columns, test charts in a grid below. */
+  .p-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 32px;
+    align-items: start;
+  }
+
+  .p-col > :first-child { margin-top: 10px; }
+
+  .metric-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 16px;
+    align-items: start;
+  }
+
+  .metric-grid .pcard { margin: 0; }
+
+  /* Settings: cards in two columns. */
+  .settings-grid {
+    columns: 2;
+    column-gap: 24px;
+  }
+
+  .settings-grid > .pcard {
+    break-inside: avoid;
+    margin: 0 0 24px;
+  }
+
+  /* Session: a big timer to read from across the room, controls and the list on the right. */
+  .runner:not(.finish) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) clamp(320px, 27vw, 420px);
+    max-width: none;
+    padding: 0;
+  }
+
+  .runner-main {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    height: 100dvh;
+    padding: 18px 40px 28px;
+  }
+
+  .runner-side {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    height: 100dvh;
+    min-height: 0;
+    padding: 22px 20px 20px;
+    background: var(--surface);
+    border-left: 1px solid var(--line);
+  }
+
+  .side-head {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    font-size: 18px;
+  }
+
+  .side-list {
+    position: relative;
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    margin: 0 -8px;
+    padding: 0 8px;
+    border-top: 1px solid var(--line);
+    scrollbar-width: thin;
+    scrollbar-color: #3a3a40 transparent;
+  }
+
+  .side-list .ex-row {
+    padding: 11px 8px;
+    font-size: 15px;
+  }
+
+  .side-list .ex-row.current {
+    background: var(--surface-2);
+    border-radius: 10px;
+  }
+
+  .finish-now {
+    margin: 0 auto;
+    padding: 2px 10px;
+  }
+
+  .runner-side .secondary-row {
+    flex-wrap: wrap;
+    margin-top: 0;
+  }
+
+  .runner-side .secondary-row .ghost { flex: 1 1 30%; }
+  .runner-side .secondary-row .ghost.warn { flex: 1 1 100%; }
+  .runner-side .dock.runner-dock { padding: 0; }
+
+  .key-hints {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 14px;
+    font-size: 13px;
+    color: var(--muted);
+  }
+
+  .key-hints li {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .runner-top { min-height: 48px; }
+  .runner-count { font-size: 18px; }
+  .runner-actions { gap: 4px; }
+
+  .runner .progress {
+    height: 6px;
+    margin: 10px 0 20px;
+  }
+
+  .ex-name {
+    font-size: clamp(30px, 5.4vh, 64px);
+    -webkit-line-clamp: 2;
+  }
+
+  .stage { gap: clamp(6px, 1.2vh, 14px); }
+  .step-label { font-size: clamp(16px, 2.8vh, 30px); }
+  .unit { font-size: clamp(24px, 4.6vh, 52px); }
+  .resting .unit { font-size: clamp(20px, 3.6vh, 40px); }
+
+  .detail {
+    max-width: 52ch;
+    font-size: clamp(16px, 2.3vh, 26px);
+  }
+
+  /* Sized by the window height, and by the width left beside the side panel. */
+  .big-xl { font-size: min(48vh, calc((100vw - 500px) / 2)); }
+  .big-l { font-size: min(40vh, calc((100vw - 500px) / 2.9)); }
+  .big-m { font-size: min(20vh, calc((100vw - 500px) / 5.6)); }
+  .big-s { font-size: min(11vh, calc((100vw - 500px) / 10)); }
+  .lines li { font-size: min(7.5vh, calc((100vw - 500px) / 14)); }
+
+  .preview {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 4px 14px;
+    padding: 16px 20px;
+    font-size: clamp(16px, 2.2vh, 22px);
+  }
+
+  .preview b { font-size: clamp(18px, 2.8vh, 28px); }
+
+  .runner.finish { max-width: 620px; }
+  .finish-inner { padding-top: 8vh; }
+}

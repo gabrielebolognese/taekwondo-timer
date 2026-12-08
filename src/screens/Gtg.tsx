@@ -21,7 +21,7 @@ export function Gtg({ pos, done, onToggle, onRun }: Props) {
   const doneToday = slots.filter((s) => done.includes(s.index)).length;
 
   return (
-    <div className="screen">
+    <div className="screen gtg-screen">
       <span className="eyebrow">Month {pos.month} · Week {pos.week} · Day {pos.day}</span>
       <h2 className="day-title">GTG today</h2>
       <p className="gtg-progress"><b>{doneToday}</b> of {slots.length} done</p>

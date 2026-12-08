@@ -39,10 +39,10 @@ interface Props {
 export function Tests({ entries, isTestDay, onAdd, onEdit }: Props) {
   const sorted = sortEntries(entries);
   return (
-    <div className="screen">
+    <div className="screen tests-screen">
       <h2 className="day-title">Test log</h2>
       <p className="muted small">One entry per Day 6. Plan weeks run 1 to 24.</p>
-      <div className="split">
+      <div className="split tests-actions">
         <button className={isTestDay ? 'primary small-primary' : 'secondary'} onClick={onAdd}>Log test</button>
         <button className="secondary" onClick={() => exportCsv(entries)} disabled={!entries.length}>Export CSV</button>
       </div>

@@ -6,7 +6,7 @@ import { VitePWA } from 'vite-plugin-pwa';
 // GitHub Pages serves the app from /<repo-name>/. The deploy workflow sets BASE_PATH from the repo name.
 const base = process.env.BASE_PATH ?? '/taekwondo-timer/';
 
-// Shown in Settings so it is clear which version a phone is running.
+// Shown in Settings so it is clear which version a device is running.
 function commit() {
   if (process.env.GITHUB_SHA) return process.env.GITHUB_SHA.slice(0, 7);
   try {
@@ -35,7 +35,6 @@ export default defineConfig({
         theme_color: '#0b0b0c',
         background_color: '#0b0b0c',
         display: 'standalone',
-        orientation: 'portrait',
       },
       workbox: {
         // The plugin adds manifest.webmanifest itself; listing it here too makes Workbox reject the precache.

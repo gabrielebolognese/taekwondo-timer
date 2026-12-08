@@ -1,4 +1,6 @@
 import { useEffect, useRef, useState, type ChangeEvent } from 'react';
+import { Modal } from '../Modal';
+import { TAP } from '../lib/device';
 import { shareOrDownload } from '../lib/files';
 import { whistle } from '../lib/audio';
 import { useStored, useSyncStatus, useTwoTap } from '../lib/hooks';
@@ -14,12 +16,14 @@ const MAX_FILE = 5_000_000;
 
 export function Settings() {
   return (
-    <div className="screen">
+    <div className="screen settings-screen">
       <h2 className="day-title">Settings</h2>
-      <VoiceCard />
-      <StorageCard />
-      <SyncCard />
-      <BackupCard />
+      <div className="settings-grid">
+        <VoiceCard />
+        <StorageCard />
+        <SyncCard />
+        <BackupCard />
+      </div>
       <p className="muted small version">Version {__APP_VERSION__}, built {__BUILD_DATE__}</p>
     </div>
   );
@@ -54,7 +58,7 @@ function VoiceCard() {
           </div>
           <p className="muted small">
             Says the exercise, set and reps, warns 10 seconds before a rest ends and blows a whistle to start.
-            The ringer switch on silent can mute it.
+            On an iPhone, the ringer switch on silent can mute it.
           </p>
           <label className="text-field select-field">
             <span>Voice</span>
@@ -79,7 +83,7 @@ function StorageCard() {
   }, []);
   return (
     <section className="pcard">
-      <span className="eyebrow">On this phone</span>
+      <span className="eyebrow">On this device</span>
       <p className={persistent ? 'ok-text' : persistent === false ? 'warn-text' : undefined}>
         Storage: {persistent === null ? 'checking' : persistent ? 'persistent' : 'may be cleared'}
       </p>
@@ -203,7 +207,7 @@ function ConflictCard({ conflict }: { conflict: Conflict }) {
       <b>Which copy should be kept?</b>
       <p className="muted small">The copy you keep replaces the other one.</p>
       <div className="choice">
-        <span className="eyebrow">This phone{newer === 'device' ? ' · newer' : ''}</span>
+        <span className="eyebrow">This device{newer === 'device' ? ' · newer' : ''}</span>
         <span className="small">{describe(conflict.local)}</span>
         <span className="muted small">{changed(conflict.localAt)}</span>
       </div>
@@ -214,11 +218,11 @@ function ConflictCard({ conflict }: { conflict: Conflict }) {
       </div>
       <div className="split">
         <button className={`secondary${deviceArmed ? ' danger' : ''}`} onClick={tapDevice}>
-          {deviceArmed ? 'Tap to confirm' : 'Keep this phone'}
+          {deviceArmed ? `${TAP} to confirm` : 'Keep this device'}
         </button>
         {conflict.cloud && (
           <button className={`secondary${cloudArmed ? ' danger' : ''}`} onClick={tapCloud}>
-            {cloudArmed ? 'Tap to confirm' : 'Keep cloud'}
+            {cloudArmed ? `${TAP} to confirm` : 'Keep cloud'}
           </button>
         )}
       </div>
@@ -272,26 +276,24 @@ function BackupCard() {
       {notice && <p className="ok-text small">{notice}</p>}
 
       {incoming && (
-        <div className="sheet-backdrop" onClick={() => setIncoming(null)}>
-          <div className="sheet" role="dialog" aria-modal="true" aria-labelledby="import-title" onClick={(e) => e.stopPropagation()}>
-            <h2 id="import-title" className="confirm-title">Replace your data with this backup?</h2>
-            <div className="choice">
-              <span className="eyebrow">Backup{incoming.madeAt ? ` · ${shortTime(incoming.madeAt)}` : ''}</span>
-              <span className="small">{describe(incoming.record)}</span>
-            </div>
-            <div className="choice">
-              <span className="eyebrow">On this phone now</span>
-              <span className="small">{describe(currentRecord())}</span>
-            </div>
-            <p className="small muted">
-              Everything on this phone is replaced by the backup{status.state !== 'off' ? ', then the cloud copy is updated to match' : ''}.
-            </p>
-            <div className="split">
-              <button className="secondary" onClick={() => setIncoming(null)}>Cancel</button>
-              <button className="primary small-primary" onClick={replace}>Replace</button>
-            </div>
+        <Modal onClose={() => setIncoming(null)} labelledBy="import-title">
+          <h2 id="import-title" className="confirm-title">Replace your data with this backup?</h2>
+          <div className="choice">
+            <span className="eyebrow">Backup{incoming.madeAt ? ` · ${shortTime(incoming.madeAt)}` : ''}</span>
+            <span className="small">{describe(incoming.record)}</span>
           </div>
-        </div>
+          <div className="choice">
+            <span className="eyebrow">On this device now</span>
+            <span className="small">{describe(currentRecord())}</span>
+          </div>
+          <p className="small muted">
+            Everything on this device is replaced by the backup{status.state !== 'off' ? ', then the cloud copy is updated to match' : ''}.
+          </p>
+          <div className="split">
+            <button className="secondary" onClick={() => setIncoming(null)}>Cancel</button>
+            <button className="primary small-primary" onClick={replace}>Replace</button>
+          </div>
+        </Modal>
       )}
     </section>
   );

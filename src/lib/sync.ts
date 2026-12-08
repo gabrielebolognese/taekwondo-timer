@@ -290,7 +290,7 @@ async function reconcile(afterConflict: boolean): Promise<void> {
       // First sync with this cloud.
       if (isEmpty(local) || sameRecord(local, cloud)) return pull();
       ok();
-      return setStatus({ state: 'conflict', message: 'This phone and the cloud have different data.', conflict: { local, localAt, cloud, cloudAt } });
+      return setStatus({ state: 'conflict', message: 'This device and the cloud have different data.', conflict: { local, localAt, cloud, cloudAt } });
     }
 
     const localChanged = localAt > base;

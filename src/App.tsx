@@ -10,6 +10,7 @@ import { Home } from './screens/Home';
 import { Progress } from './screens/Progress';
 import { Runner } from './screens/Runner';
 import { Settings } from './screens/Settings';
+import { Modal } from './Modal';
 import { TabIcon } from './TabIcon';
 import { TestForm, Tests } from './screens/Tests';
 
@@ -207,6 +208,7 @@ export function App() {
       {tab === 'settings' && <Settings />}
 
       <nav className="tabs">
+        <div className="brand" aria-hidden="true">TKD Timer</div>
         {TABS.map((t) => (
           <button
             key={t.id}
@@ -222,30 +224,29 @@ export function App() {
                 <span className="tab-badge" aria-label="Sync needs attention" />
               )}
             </span>
+            <span className="tab-label">{t.label}</span>
           </button>
         ))}
       </nav>
 
       {testDraft && (
-        <div className="sheet-backdrop" onClick={() => setTestDraft(null)}>
-          <div className="sheet" onClick={(e) => e.stopPropagation()}>
-            <div className="sheet-head">
-              <b>{testDraft.id ? 'Edit test' : 'Log test'}</b>
-            </div>
-            <TestForm
-              initial={testDraft}
-              onSave={(t) => {
-                upsertTest(t);
-                setTestDraft(null);
-              }}
-              onCancel={() => setTestDraft(null)}
-              onDelete={testDraft.id ? () => {
-                setTests((list) => list.filter((x) => x.id !== testDraft.id));
-                setTestDraft(null);
-              } : undefined}
-            />
+        <Modal onClose={() => setTestDraft(null)} labelledBy="test-title">
+          <div className="sheet-head">
+            <b id="test-title">{testDraft.id ? 'Edit test' : 'Log test'}</b>
           </div>
-        </div>
+          <TestForm
+            initial={testDraft}
+            onSave={(t) => {
+              upsertTest(t);
+              setTestDraft(null);
+            }}
+            onCancel={() => setTestDraft(null)}
+            onDelete={testDraft.id ? () => {
+              setTests((list) => list.filter((x) => x.id !== testDraft.id));
+              setTestDraft(null);
+            } : undefined}
+          />
+        </Modal>
       )}
     </div>
   );

@@ -1,8 +1,31 @@
 # Taekwondo Timer
 
-Offline PWA that runs the 6 month training plan and the daily GTG sets on an iPhone.
-No accounts, no analytics. All state is in IndexedDB on the phone, with an optional cloud copy on
-your own Cloudflare Worker and JSON backup files.
+Offline PWA that runs the 6 month training plan and the daily GTG sets. It is laid out for a
+computer screen you watch while training, and still works on an iPhone.
+No accounts, no analytics. All state is in IndexedDB on the device, with an optional cloud copy on
+your own Cloudflare Worker and JSON backup files (which is also how a computer and a phone share
+the same history).
+
+## On a computer
+
+Windows 960 px wide or more get the computer layout; narrower windows and phones get the phone
+layout, which is unchanged.
+
+- A sidebar replaces the bottom tab bar. Train shows the day's plan on the left and Start session,
+  Mark as completed and the rules on the right. GTG and Tests list their cards in two columns,
+  Progress and Settings use two columns, and sheets open in the middle of the screen (Escape or a
+  click outside closes them).
+- The session screen fills the window: the exercise name, the timer or reps sized to the window
+  height so they can be read from across the room, and Up next at the bottom. The right panel
+  keeps the exercise list visible (it follows the current exercise; click one to jump to it), the
+  controls and the keyboard shortcuts. The button next to the speaker goes full screen.
+- Keyboard during a session: **Space** is the main button (Start, Pause, Resume, Set done, Skip
+  rest), **→** moves on (Skip), **←** or **Backspace** goes back, **+** adds 15 s to a rest,
+  **Y** and **N** answer Landed / Missed on test attempts, **M** mutes the voice and **F** toggles
+  full screen. After a mouse click Space still means the main button; a button reached with Tab
+  keeps its own Space.
+- "Tap" in the app's wording becomes "Click" on a computer.
+
 
 ## Plan data
 
@@ -49,7 +72,7 @@ Interpretation choices the parser makes:
 
 ## Storage, sync and backups
 
-- **On the phone.** IndexedDB, database `tkd`, store `state` (through idb-keyval), mirrored in
+- **On the device.** IndexedDB, database `tkd`, store `state` (through idb-keyval), mirrored in
   memory so screens read it synchronously (`src/lib/storage.ts`). Versions before this one used
   `localStorage` keys starting with `tkd.`: the first launch copies them into IndexedDB, reads them
   back to check, then deletes them. A key already in IndexedDB is never overwritten by a
@@ -113,9 +136,12 @@ Wake Lock and the service worker need HTTPS, so test those on the deployed site.
 3. The workflow in `.github/workflows/deploy.yml` builds and publishes on every push to `main`.
    The site is at `https://<user>.github.io/<repo>/`.
 
-## Install on iPhone
+## Install
 
-Open the site in Safari, tap Share, then **Add to Home Screen**. Open it once while online so it
+On a computer, open the site in Chrome or Edge and use the install button in the address bar
+(or keep it as a tab). Allow the site to play sound; the first click unlocks audio.
+
+On an iPhone, open the site in Safari, tap Share, then **Add to Home Screen**. Open it once while online so it
 caches itself; after that it works offline. New versions install the next time you open the app
 online (never in the middle of a session).
 
