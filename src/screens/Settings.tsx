@@ -36,7 +36,7 @@ function VoiceCard() {
   useEffect(() => onVoicesChanged(() => setVoices(englishVoices())), []);
   const test = () => {
     whistle();
-    say('Depth jump from box. Set 1 of 4. 4 reps.', 800, true);
+    say('Snap-down to max jump. Set 1 of 4. 4 reps.', 800, true);
   };
   return (
     <section className="pcard">

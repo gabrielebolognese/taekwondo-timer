@@ -18,7 +18,7 @@ Oct 15, 2026 · @Gabriele Bolognese
 
 - **Week 4 of every month:** deload. Do half the sets, same effort.
 - **Stop rule:** 3 reps in a row under 90% of your session best (height, flight time or rotation) = that exercise is done for the day.
-- **Rest:** jumps and strength 2 min, contrast rounds 3 min, tricks 60 to 90 s, flexibility none.
+- **Rest:** jumps and strength 2 min, tricks 60 to 90 s, flexibility none.
 - **Ball height:** start at the height you hit 8/10. 8/10 = raise it 5 cm next session. Under 5/10 = lower it 5 cm.
 - **Film** every trick set on Wed and Sat.
 
@@ -36,8 +36,8 @@ Target: clean 480 and 540 on video (high chamber, full extension, 540 lands on t
 
 | Day | Exercise | Do |
 | --- | --- | --- |
-| Mon | Depth jump from box | 4×4 |
-| Mon | Isometric squat on strap (5 s max push), then box jumps | 3 rounds of 1 push + 3 jumps |
+| Mon | Snap-down to max jump (rise on your toes, drop fast into a quarter squat, jump at once) | 4×4 |
+| Mon | Pause jump (hold a quarter squat for 3 s, then jump max) | 3×3 |
 | Mon | Weighted pistol | 3×5 per leg |
 | Mon | Single-leg hip thrust | 3×8 per leg |
 | Mon | Sliding leg curl, both legs (towel on smooth floor, 4 s lowering) | 3×6 |
@@ -80,8 +80,8 @@ Target: 540 landed 8/10, slow kicks touching the ball at chest height. Expect th
 
 | Day | Exercise | Do |
 | --- | --- | --- |
-| Mon | Depth jump from box | 5×4 |
-| Mon | Isometric squat on strap, then box jumps | 4 rounds of 1 push + 3 jumps |
+| Mon | Snap-down to max jump | 5×4 |
+| Mon | Pause jump | 4×3 |
 | Mon | Weighted pistol | 4×5 per leg |
 | Mon | Single-leg hip thrust | 3×8 per leg, add 1 disc |
 | Mon | Sliding leg curl, both legs (4 s lowering) | 3×10 |
@@ -123,8 +123,8 @@ Target: first landed 720s on a mat, fast kicks touching the ball at chest height
 
 | Day | Exercise | Do |
 | --- | --- | --- |
-| Mon | Depth jump from box, raised 10 cm on a stable platform | 5×5 |
-| Mon | Isometric squat on strap, then box jumps | 4 rounds of 1 push + 4 jumps |
+| Mon | Tuck jump into max jump (land the tuck jump and rebound into a max jump at once) | 5×5 |
+| Mon | Pause jump | 4×4 |
 | Mon | Weighted pistol, more weight | 4×6 per leg |
 | Mon | Single-leg hip thrust | 4×8 per leg |
 | Mon | Sliding leg curl, single leg (4 s lowering) | 4×5 per leg |
@@ -166,8 +166,8 @@ Target: 720 landed 5/10, first 720s touching the ball at hip height. From here e
 
 | Day | Exercise | Do |
 | --- | --- | --- |
-| Mon | Depth jump from raised box | 5×5 |
-| Mon | Isometric squat on strap, then box jumps | 4 rounds of 1 push + 4 jumps |
+| Mon | Tuck jump into max jump | 5×5 |
+| Mon | Pause jump | 4×4 |
 | Mon | Weighted pistol | 4×6 per leg, add weight when all reps are clean |
 | Mon | Single-leg hip thrust | 4×8 per leg |
 | Mon | Sliding leg curl, single leg (4 s lowering) | 4×6 per leg |
@@ -207,9 +207,9 @@ Target: 720 landed 7/10, 720 to ball above hip height, standing kicks at chest h
 
 | Day | Exercise | Do |
 | --- | --- | --- |
-| Mon | Depth jump from raised box | 5×5 |
-| Mon | Single-leg depth jump, low box | 3×3 per leg |
-| Mon | Isometric squat on strap, then box jumps | 4 rounds of 1 push + 4 jumps |
+| Mon | Tuck jump into max jump | 5×5 |
+| Mon | Single-leg hop into max hop (small hop, land on the same leg, hop max at once) | 3×3 per leg |
+| Mon | Pause jump | 4×4 |
 | Mon | Weighted pistol | 4×6 per leg |
 | Mon | Single-leg hip thrust | 4×10 per leg |
 | Mon | Sliding leg curl, single leg (5 s lowering) | 4×8 per leg |
@@ -248,8 +248,8 @@ Target: 720 landed 8/10, 720 to ball at chest height, fast kicks above chest hei
 
 | Day | Exercise | Do |
 | --- | --- | --- |
-| Mon | Depth jump from raised box | 4×4 |
-| Mon | Isometric squat on strap, then box jumps | 3 rounds of 1 push + 3 jumps |
+| Mon | Tuck jump into max jump | 4×4 |
+| Mon | Pause jump | 3×3 |
 | Mon | Weighted pistol | 3×5 per leg |
 | Mon | Single-leg hip thrust | 3×8 per leg |
 | Mon | Sliding leg curl, single leg (4 s lowering) | 3×6 per leg |

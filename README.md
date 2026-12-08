@@ -38,7 +38,7 @@ Interpretation choices the parser makes:
 - Days are numbered 1 to 7 (Mon = Day 1 ... Sun = Day 7).
 - Week 4 halves sets, rounds, EMOM minutes and sprint reps, rounded up. Tests, warm-ups and the
   Day 7 10 min block are not halved.
-- Rest between sets and rounds: jumps and strength 2 min, contrast 3 min, tricks 90 s (upper end
+- Rest between sets and rounds: jumps and strength 2 min, tricks 90 s (upper end
   of 60 to 90 s), flexibility 30 s (the plan says none; the app gives time to reset the position).
   On Days 2 and 5 only "Fast kicks to ball" gets trick rest. Spins (360, 480, 540, 720, tornado)
   count as tricks even on power days.

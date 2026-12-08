@@ -10,7 +10,7 @@
   },
   {
    "label": "Rest",
-   "text": "jumps and strength 2 min, contrast rounds 3 min, tricks 60 to 90 s, flexibility none."
+   "text": "jumps and strength 2 min, tricks 60 to 90 s, flexibility none."
   },
   {
    "label": "Ball height",
@@ -24,9 +24,9 @@
  "rest": {
   "jump": 120,
   "strength": 120,
-  "contrast": 180,
   "trick": 90,
-  "flex": 30
+  "flex": 30,
+  "contrast": 120
  },
  "months": [
   {
@@ -74,7 +74,7 @@
        },
        "exercises": [
         {
-         "name": "Depth jump from box",
+         "name": "Snap-down to max jump (rise on your toes, drop fast into a quarter squat, jump at once)",
          "do": "4×4",
          "cat": "jump",
          "restSec": 120,
@@ -86,14 +86,16 @@
          "setWord": "Set"
         },
         {
-         "name": "Isometric squat on strap (5 s max push), then box jumps",
-         "do": "3 rounds of 1 push + 3 jumps",
-         "cat": "contrast",
-         "restSec": 180,
-         "kind": "contrast",
-         "rounds": 3,
-         "jumps": 3,
-         "pushSec": 5
+         "name": "Pause jump (hold a quarter squat for 3 s, then jump max)",
+         "do": "3×3",
+         "cat": "jump",
+         "restSec": 120,
+         "kind": "sets",
+         "sets": 3,
+         "reps": 3,
+         "perSide": false,
+         "unit": "reps",
+         "setWord": "Set"
         },
         {
          "name": "Weighted pistol",
@@ -946,7 +948,7 @@
        },
        "exercises": [
         {
-         "name": "Depth jump from box",
+         "name": "Snap-down to max jump (rise on your toes, drop fast into a quarter squat, jump at once)",
          "do": "4×4",
          "cat": "jump",
          "restSec": 120,
@@ -958,14 +960,16 @@
          "setWord": "Set"
         },
         {
-         "name": "Isometric squat on strap (5 s max push), then box jumps",
-         "do": "3 rounds of 1 push + 3 jumps",
-         "cat": "contrast",
-         "restSec": 180,
-         "kind": "contrast",
-         "rounds": 3,
-         "jumps": 3,
-         "pushSec": 5
+         "name": "Pause jump (hold a quarter squat for 3 s, then jump max)",
+         "do": "3×3",
+         "cat": "jump",
+         "restSec": 120,
+         "kind": "sets",
+         "sets": 3,
+         "reps": 3,
+         "perSide": false,
+         "unit": "reps",
+         "setWord": "Set"
         },
         {
          "name": "Weighted pistol",
@@ -1818,7 +1822,7 @@
        },
        "exercises": [
         {
-         "name": "Depth jump from box",
+         "name": "Snap-down to max jump (rise on your toes, drop fast into a quarter squat, jump at once)",
          "do": "4×4",
          "cat": "jump",
          "restSec": 120,
@@ -1830,14 +1834,16 @@
          "setWord": "Set"
         },
         {
-         "name": "Isometric squat on strap (5 s max push), then box jumps",
-         "do": "3 rounds of 1 push + 3 jumps",
-         "cat": "contrast",
-         "restSec": 180,
-         "kind": "contrast",
-         "rounds": 3,
-         "jumps": 3,
-         "pushSec": 5
+         "name": "Pause jump (hold a quarter squat for 3 s, then jump max)",
+         "do": "3×3",
+         "cat": "jump",
+         "restSec": 120,
+         "kind": "sets",
+         "sets": 3,
+         "reps": 3,
+         "perSide": false,
+         "unit": "reps",
+         "setWord": "Set"
         },
         {
          "name": "Weighted pistol",
@@ -2690,7 +2696,7 @@
        },
        "exercises": [
         {
-         "name": "Depth jump from box",
+         "name": "Snap-down to max jump (rise on your toes, drop fast into a quarter squat, jump at once)",
          "do": "2×4",
          "cat": "jump",
          "restSec": 120,
@@ -2702,14 +2708,16 @@
          "setWord": "Set"
         },
         {
-         "name": "Isometric squat on strap (5 s max push), then box jumps",
-         "do": "2 rounds of 1 push + 3 jumps",
-         "cat": "contrast",
-         "restSec": 180,
-         "kind": "contrast",
-         "rounds": 2,
-         "jumps": 3,
-         "pushSec": 5
+         "name": "Pause jump (hold a quarter squat for 3 s, then jump max)",
+         "do": "2×3",
+         "cat": "jump",
+         "restSec": 120,
+         "kind": "sets",
+         "sets": 2,
+         "reps": 3,
+         "perSide": false,
+         "unit": "reps",
+         "setWord": "Set"
         },
         {
          "name": "Weighted pistol",
@@ -3573,7 +3581,7 @@
        },
        "exercises": [
         {
-         "name": "Depth jump from box",
+         "name": "Snap-down to max jump",
          "do": "5×4",
          "cat": "jump",
          "restSec": 120,
@@ -3582,18 +3590,21 @@
          "reps": 4,
          "perSide": false,
          "unit": "reps",
-         "setWord": "Set"
+         "setWord": "Set",
+         "note": "Rise on your toes, drop fast into a quarter squat, jump at once"
         },
         {
-         "name": "Isometric squat on strap, then box jumps",
-         "do": "4 rounds of 1 push + 3 jumps",
-         "cat": "contrast",
-         "restSec": 180,
-         "kind": "contrast",
-         "rounds": 4,
-         "jumps": 3,
-         "pushSec": 5,
-         "note": "5 s max push"
+         "name": "Pause jump",
+         "do": "4×3",
+         "cat": "jump",
+         "restSec": 120,
+         "kind": "sets",
+         "sets": 4,
+         "reps": 3,
+         "perSide": false,
+         "unit": "reps",
+         "setWord": "Set",
+         "note": "Hold a quarter squat for 3 s, then jump max"
         },
         {
          "name": "Weighted pistol",
@@ -4467,7 +4478,7 @@
        },
        "exercises": [
         {
-         "name": "Depth jump from box",
+         "name": "Snap-down to max jump",
          "do": "5×4",
          "cat": "jump",
          "restSec": 120,
@@ -4476,18 +4487,21 @@
          "reps": 4,
          "perSide": false,
          "unit": "reps",
-         "setWord": "Set"
+         "setWord": "Set",
+         "note": "Rise on your toes, drop fast into a quarter squat, jump at once"
         },
         {
-         "name": "Isometric squat on strap, then box jumps",
-         "do": "4 rounds of 1 push + 3 jumps",
-         "cat": "contrast",
-         "restSec": 180,
-         "kind": "contrast",
-         "rounds": 4,
-         "jumps": 3,
-         "pushSec": 5,
-         "note": "5 s max push"
+         "name": "Pause jump",
+         "do": "4×3",
+         "cat": "jump",
+         "restSec": 120,
+         "kind": "sets",
+         "sets": 4,
+         "reps": 3,
+         "perSide": false,
+         "unit": "reps",
+         "setWord": "Set",
+         "note": "Hold a quarter squat for 3 s, then jump max"
         },
         {
          "name": "Weighted pistol",
@@ -5361,7 +5375,7 @@
        },
        "exercises": [
         {
-         "name": "Depth jump from box",
+         "name": "Snap-down to max jump",
          "do": "5×4",
          "cat": "jump",
          "restSec": 120,
@@ -5370,18 +5384,21 @@
          "reps": 4,
          "perSide": false,
          "unit": "reps",
-         "setWord": "Set"
+         "setWord": "Set",
+         "note": "Rise on your toes, drop fast into a quarter squat, jump at once"
         },
         {
-         "name": "Isometric squat on strap, then box jumps",
-         "do": "4 rounds of 1 push + 3 jumps",
-         "cat": "contrast",
-         "restSec": 180,
-         "kind": "contrast",
-         "rounds": 4,
-         "jumps": 3,
-         "pushSec": 5,
-         "note": "5 s max push"
+         "name": "Pause jump",
+         "do": "4×3",
+         "cat": "jump",
+         "restSec": 120,
+         "kind": "sets",
+         "sets": 4,
+         "reps": 3,
+         "perSide": false,
+         "unit": "reps",
+         "setWord": "Set",
+         "note": "Hold a quarter squat for 3 s, then jump max"
         },
         {
          "name": "Weighted pistol",
@@ -6255,7 +6272,7 @@
        },
        "exercises": [
         {
-         "name": "Depth jump from box",
+         "name": "Snap-down to max jump",
          "do": "3×4",
          "cat": "jump",
          "restSec": 120,
@@ -6264,18 +6281,21 @@
          "reps": 4,
          "perSide": false,
          "unit": "reps",
-         "setWord": "Set"
+         "setWord": "Set",
+         "note": "Rise on your toes, drop fast into a quarter squat, jump at once"
         },
         {
-         "name": "Isometric squat on strap, then box jumps",
-         "do": "2 rounds of 1 push + 3 jumps",
-         "cat": "contrast",
-         "restSec": 180,
-         "kind": "contrast",
-         "rounds": 2,
-         "jumps": 3,
-         "pushSec": 5,
-         "note": "5 s max push"
+         "name": "Pause jump",
+         "do": "2×3",
+         "cat": "jump",
+         "restSec": 120,
+         "kind": "sets",
+         "sets": 2,
+         "reps": 3,
+         "perSide": false,
+         "unit": "reps",
+         "setWord": "Set",
+         "note": "Hold a quarter squat for 3 s, then jump max"
         },
         {
          "name": "Weighted pistol",
@@ -7160,7 +7180,7 @@
        },
        "exercises": [
         {
-         "name": "Depth jump from box, raised 10 cm on a stable platform",
+         "name": "Tuck jump into max jump (land the tuck jump and rebound into a max jump at once)",
          "do": "5×5",
          "cat": "jump",
          "restSec": 120,
@@ -7172,15 +7192,17 @@
          "setWord": "Set"
         },
         {
-         "name": "Isometric squat on strap, then box jumps",
-         "do": "4 rounds of 1 push + 4 jumps",
-         "cat": "contrast",
-         "restSec": 180,
-         "kind": "contrast",
-         "rounds": 4,
-         "jumps": 4,
-         "pushSec": 5,
-         "note": "5 s max push"
+         "name": "Pause jump",
+         "do": "4×4",
+         "cat": "jump",
+         "restSec": 120,
+         "kind": "sets",
+         "sets": 4,
+         "reps": 4,
+         "perSide": false,
+         "unit": "reps",
+         "setWord": "Set",
+         "note": "Hold a quarter squat for 3 s, then jump max"
         },
         {
          "name": "Weighted pistol, more weight",
@@ -8042,7 +8064,7 @@
        },
        "exercises": [
         {
-         "name": "Depth jump from box, raised 10 cm on a stable platform",
+         "name": "Tuck jump into max jump (land the tuck jump and rebound into a max jump at once)",
          "do": "5×5",
          "cat": "jump",
          "restSec": 120,
@@ -8054,15 +8076,17 @@
          "setWord": "Set"
         },
         {
-         "name": "Isometric squat on strap, then box jumps",
-         "do": "4 rounds of 1 push + 4 jumps",
-         "cat": "contrast",
-         "restSec": 180,
-         "kind": "contrast",
-         "rounds": 4,
-         "jumps": 4,
-         "pushSec": 5,
-         "note": "5 s max push"
+         "name": "Pause jump",
+         "do": "4×4",
+         "cat": "jump",
+         "restSec": 120,
+         "kind": "sets",
+         "sets": 4,
+         "reps": 4,
+         "perSide": false,
+         "unit": "reps",
+         "setWord": "Set",
+         "note": "Hold a quarter squat for 3 s, then jump max"
         },
         {
          "name": "Weighted pistol, more weight",
@@ -8924,7 +8948,7 @@
        },
        "exercises": [
         {
-         "name": "Depth jump from box, raised 10 cm on a stable platform",
+         "name": "Tuck jump into max jump (land the tuck jump and rebound into a max jump at once)",
          "do": "5×5",
          "cat": "jump",
          "restSec": 120,
@@ -8936,15 +8960,17 @@
          "setWord": "Set"
         },
         {
-         "name": "Isometric squat on strap, then box jumps",
-         "do": "4 rounds of 1 push + 4 jumps",
-         "cat": "contrast",
-         "restSec": 180,
-         "kind": "contrast",
-         "rounds": 4,
-         "jumps": 4,
-         "pushSec": 5,
-         "note": "5 s max push"
+         "name": "Pause jump",
+         "do": "4×4",
+         "cat": "jump",
+         "restSec": 120,
+         "kind": "sets",
+         "sets": 4,
+         "reps": 4,
+         "perSide": false,
+         "unit": "reps",
+         "setWord": "Set",
+         "note": "Hold a quarter squat for 3 s, then jump max"
         },
         {
          "name": "Weighted pistol, more weight",
@@ -9806,7 +9832,7 @@
        },
        "exercises": [
         {
-         "name": "Depth jump from box, raised 10 cm on a stable platform",
+         "name": "Tuck jump into max jump (land the tuck jump and rebound into a max jump at once)",
          "do": "3×5",
          "cat": "jump",
          "restSec": 120,
@@ -9818,15 +9844,17 @@
          "setWord": "Set"
         },
         {
-         "name": "Isometric squat on strap, then box jumps",
-         "do": "2 rounds of 1 push + 4 jumps",
-         "cat": "contrast",
-         "restSec": 180,
-         "kind": "contrast",
-         "rounds": 2,
-         "jumps": 4,
-         "pushSec": 5,
-         "note": "5 s max push"
+         "name": "Pause jump",
+         "do": "2×4",
+         "cat": "jump",
+         "restSec": 120,
+         "kind": "sets",
+         "sets": 2,
+         "reps": 4,
+         "perSide": false,
+         "unit": "reps",
+         "setWord": "Set",
+         "note": "Hold a quarter squat for 3 s, then jump max"
         },
         {
          "name": "Weighted pistol, more weight",
@@ -10699,7 +10727,7 @@
        },
        "exercises": [
         {
-         "name": "Depth jump from raised box",
+         "name": "Tuck jump into max jump",
          "do": "5×5",
          "cat": "jump",
          "restSec": 120,
@@ -10708,18 +10736,21 @@
          "reps": 5,
          "perSide": false,
          "unit": "reps",
-         "setWord": "Set"
+         "setWord": "Set",
+         "note": "Land the tuck jump and rebound into a max jump at once"
         },
         {
-         "name": "Isometric squat on strap, then box jumps",
-         "do": "4 rounds of 1 push + 4 jumps",
-         "cat": "contrast",
-         "restSec": 180,
-         "kind": "contrast",
-         "rounds": 4,
-         "jumps": 4,
-         "pushSec": 5,
-         "note": "5 s max push"
+         "name": "Pause jump",
+         "do": "4×4",
+         "cat": "jump",
+         "restSec": 120,
+         "kind": "sets",
+         "sets": 4,
+         "reps": 4,
+         "perSide": false,
+         "unit": "reps",
+         "setWord": "Set",
+         "note": "Hold a quarter squat for 3 s, then jump max"
         },
         {
          "name": "Weighted pistol",
@@ -11569,7 +11600,7 @@
        },
        "exercises": [
         {
-         "name": "Depth jump from raised box",
+         "name": "Tuck jump into max jump",
          "do": "5×5",
          "cat": "jump",
          "restSec": 120,
@@ -11578,18 +11609,21 @@
          "reps": 5,
          "perSide": false,
          "unit": "reps",
-         "setWord": "Set"
+         "setWord": "Set",
+         "note": "Land the tuck jump and rebound into a max jump at once"
         },
         {
-         "name": "Isometric squat on strap, then box jumps",
-         "do": "4 rounds of 1 push + 4 jumps",
-         "cat": "contrast",
-         "restSec": 180,
-         "kind": "contrast",
-         "rounds": 4,
-         "jumps": 4,
-         "pushSec": 5,
-         "note": "5 s max push"
+         "name": "Pause jump",
+         "do": "4×4",
+         "cat": "jump",
+         "restSec": 120,
+         "kind": "sets",
+         "sets": 4,
+         "reps": 4,
+         "perSide": false,
+         "unit": "reps",
+         "setWord": "Set",
+         "note": "Hold a quarter squat for 3 s, then jump max"
         },
         {
          "name": "Weighted pistol",
@@ -12439,7 +12473,7 @@
        },
        "exercises": [
         {
-         "name": "Depth jump from raised box",
+         "name": "Tuck jump into max jump",
          "do": "5×5",
          "cat": "jump",
          "restSec": 120,
@@ -12448,18 +12482,21 @@
          "reps": 5,
          "perSide": false,
          "unit": "reps",
-         "setWord": "Set"
+         "setWord": "Set",
+         "note": "Land the tuck jump and rebound into a max jump at once"
         },
         {
-         "name": "Isometric squat on strap, then box jumps",
-         "do": "4 rounds of 1 push + 4 jumps",
-         "cat": "contrast",
-         "restSec": 180,
-         "kind": "contrast",
-         "rounds": 4,
-         "jumps": 4,
-         "pushSec": 5,
-         "note": "5 s max push"
+         "name": "Pause jump",
+         "do": "4×4",
+         "cat": "jump",
+         "restSec": 120,
+         "kind": "sets",
+         "sets": 4,
+         "reps": 4,
+         "perSide": false,
+         "unit": "reps",
+         "setWord": "Set",
+         "note": "Hold a quarter squat for 3 s, then jump max"
         },
         {
          "name": "Weighted pistol",
@@ -13309,7 +13346,7 @@
        },
        "exercises": [
         {
-         "name": "Depth jump from raised box",
+         "name": "Tuck jump into max jump",
          "do": "3×5",
          "cat": "jump",
          "restSec": 120,
@@ -13318,18 +13355,21 @@
          "reps": 5,
          "perSide": false,
          "unit": "reps",
-         "setWord": "Set"
+         "setWord": "Set",
+         "note": "Land the tuck jump and rebound into a max jump at once"
         },
         {
-         "name": "Isometric squat on strap, then box jumps",
-         "do": "2 rounds of 1 push + 4 jumps",
-         "cat": "contrast",
-         "restSec": 180,
-         "kind": "contrast",
-         "rounds": 2,
-         "jumps": 4,
-         "pushSec": 5,
-         "note": "5 s max push"
+         "name": "Pause jump",
+         "do": "2×4",
+         "cat": "jump",
+         "restSec": 120,
+         "kind": "sets",
+         "sets": 2,
+         "reps": 4,
+         "perSide": false,
+         "unit": "reps",
+         "setWord": "Set",
+         "note": "Hold a quarter squat for 3 s, then jump max"
         },
         {
          "name": "Weighted pistol",
@@ -14191,7 +14231,7 @@
        },
        "exercises": [
         {
-         "name": "Depth jump from raised box",
+         "name": "Tuck jump into max jump",
          "do": "5×5",
          "cat": "jump",
          "restSec": 120,
@@ -14200,10 +14240,11 @@
          "reps": 5,
          "perSide": false,
          "unit": "reps",
-         "setWord": "Set"
+         "setWord": "Set",
+         "note": "Land the tuck jump and rebound into a max jump at once"
         },
         {
-         "name": "Single-leg depth jump, low box",
+         "name": "Single-leg hop into max hop (small hop, land on the same leg, hop max at once)",
          "do": "3×3 per leg",
          "cat": "jump",
          "restSec": 120,
@@ -14215,15 +14256,17 @@
          "setWord": "Set"
         },
         {
-         "name": "Isometric squat on strap, then box jumps",
-         "do": "4 rounds of 1 push + 4 jumps",
-         "cat": "contrast",
-         "restSec": 180,
-         "kind": "contrast",
-         "rounds": 4,
-         "jumps": 4,
-         "pushSec": 5,
-         "note": "5 s max push"
+         "name": "Pause jump",
+         "do": "4×4",
+         "cat": "jump",
+         "restSec": 120,
+         "kind": "sets",
+         "sets": 4,
+         "reps": 4,
+         "perSide": false,
+         "unit": "reps",
+         "setWord": "Set",
+         "note": "Hold a quarter squat for 3 s, then jump max"
         },
         {
          "name": "Weighted pistol",
@@ -15061,7 +15104,7 @@
        },
        "exercises": [
         {
-         "name": "Depth jump from raised box",
+         "name": "Tuck jump into max jump",
          "do": "5×5",
          "cat": "jump",
          "restSec": 120,
@@ -15070,10 +15113,11 @@
          "reps": 5,
          "perSide": false,
          "unit": "reps",
-         "setWord": "Set"
+         "setWord": "Set",
+         "note": "Land the tuck jump and rebound into a max jump at once"
         },
         {
-         "name": "Single-leg depth jump, low box",
+         "name": "Single-leg hop into max hop (small hop, land on the same leg, hop max at once)",
          "do": "3×3 per leg",
          "cat": "jump",
          "restSec": 120,
@@ -15085,15 +15129,17 @@
          "setWord": "Set"
         },
         {
-         "name": "Isometric squat on strap, then box jumps",
-         "do": "4 rounds of 1 push + 4 jumps",
-         "cat": "contrast",
-         "restSec": 180,
-         "kind": "contrast",
-         "rounds": 4,
-         "jumps": 4,
-         "pushSec": 5,
-         "note": "5 s max push"
+         "name": "Pause jump",
+         "do": "4×4",
+         "cat": "jump",
+         "restSec": 120,
+         "kind": "sets",
+         "sets": 4,
+         "reps": 4,
+         "perSide": false,
+         "unit": "reps",
+         "setWord": "Set",
+         "note": "Hold a quarter squat for 3 s, then jump max"
         },
         {
          "name": "Weighted pistol",
@@ -15931,7 +15977,7 @@
        },
        "exercises": [
         {
-         "name": "Depth jump from raised box",
+         "name": "Tuck jump into max jump",
          "do": "5×5",
          "cat": "jump",
          "restSec": 120,
@@ -15940,10 +15986,11 @@
          "reps": 5,
          "perSide": false,
          "unit": "reps",
-         "setWord": "Set"
+         "setWord": "Set",
+         "note": "Land the tuck jump and rebound into a max jump at once"
         },
         {
-         "name": "Single-leg depth jump, low box",
+         "name": "Single-leg hop into max hop (small hop, land on the same leg, hop max at once)",
          "do": "3×3 per leg",
          "cat": "jump",
          "restSec": 120,
@@ -15955,15 +16002,17 @@
          "setWord": "Set"
         },
         {
-         "name": "Isometric squat on strap, then box jumps",
-         "do": "4 rounds of 1 push + 4 jumps",
-         "cat": "contrast",
-         "restSec": 180,
-         "kind": "contrast",
-         "rounds": 4,
-         "jumps": 4,
-         "pushSec": 5,
-         "note": "5 s max push"
+         "name": "Pause jump",
+         "do": "4×4",
+         "cat": "jump",
+         "restSec": 120,
+         "kind": "sets",
+         "sets": 4,
+         "reps": 4,
+         "perSide": false,
+         "unit": "reps",
+         "setWord": "Set",
+         "note": "Hold a quarter squat for 3 s, then jump max"
         },
         {
          "name": "Weighted pistol",
@@ -16801,7 +16850,7 @@
        },
        "exercises": [
         {
-         "name": "Depth jump from raised box",
+         "name": "Tuck jump into max jump",
          "do": "3×5",
          "cat": "jump",
          "restSec": 120,
@@ -16810,10 +16859,11 @@
          "reps": 5,
          "perSide": false,
          "unit": "reps",
-         "setWord": "Set"
+         "setWord": "Set",
+         "note": "Land the tuck jump and rebound into a max jump at once"
         },
         {
-         "name": "Single-leg depth jump, low box",
+         "name": "Single-leg hop into max hop (small hop, land on the same leg, hop max at once)",
          "do": "2×3 per leg",
          "cat": "jump",
          "restSec": 120,
@@ -16825,15 +16875,17 @@
          "setWord": "Set"
         },
         {
-         "name": "Isometric squat on strap, then box jumps",
-         "do": "2 rounds of 1 push + 4 jumps",
-         "cat": "contrast",
-         "restSec": 180,
-         "kind": "contrast",
-         "rounds": 2,
-         "jumps": 4,
-         "pushSec": 5,
-         "note": "5 s max push"
+         "name": "Pause jump",
+         "do": "2×4",
+         "cat": "jump",
+         "restSec": 120,
+         "kind": "sets",
+         "sets": 2,
+         "reps": 4,
+         "perSide": false,
+         "unit": "reps",
+         "setWord": "Set",
+         "note": "Hold a quarter squat for 3 s, then jump max"
         },
         {
          "name": "Weighted pistol",
@@ -17683,7 +17735,7 @@
        },
        "exercises": [
         {
-         "name": "Depth jump from raised box",
+         "name": "Tuck jump into max jump",
          "do": "4×4",
          "cat": "jump",
          "restSec": 120,
@@ -17692,18 +17744,21 @@
          "reps": 4,
          "perSide": false,
          "unit": "reps",
-         "setWord": "Set"
+         "setWord": "Set",
+         "note": "Land the tuck jump and rebound into a max jump at once"
         },
         {
-         "name": "Isometric squat on strap, then box jumps",
-         "do": "3 rounds of 1 push + 3 jumps",
-         "cat": "contrast",
-         "restSec": 180,
-         "kind": "contrast",
-         "rounds": 3,
-         "jumps": 3,
-         "pushSec": 5,
-         "note": "5 s max push"
+         "name": "Pause jump",
+         "do": "3×3",
+         "cat": "jump",
+         "restSec": 120,
+         "kind": "sets",
+         "sets": 3,
+         "reps": 3,
+         "perSide": false,
+         "unit": "reps",
+         "setWord": "Set",
+         "note": "Hold a quarter squat for 3 s, then jump max"
         },
         {
          "name": "Weighted pistol",
@@ -18515,7 +18570,7 @@
        },
        "exercises": [
         {
-         "name": "Depth jump from raised box",
+         "name": "Tuck jump into max jump",
          "do": "4×4",
          "cat": "jump",
          "restSec": 120,
@@ -18524,18 +18579,21 @@
          "reps": 4,
          "perSide": false,
          "unit": "reps",
-         "setWord": "Set"
+         "setWord": "Set",
+         "note": "Land the tuck jump and rebound into a max jump at once"
         },
         {
-         "name": "Isometric squat on strap, then box jumps",
-         "do": "3 rounds of 1 push + 3 jumps",
-         "cat": "contrast",
-         "restSec": 180,
-         "kind": "contrast",
-         "rounds": 3,
-         "jumps": 3,
-         "pushSec": 5,
-         "note": "5 s max push"
+         "name": "Pause jump",
+         "do": "3×3",
+         "cat": "jump",
+         "restSec": 120,
+         "kind": "sets",
+         "sets": 3,
+         "reps": 3,
+         "perSide": false,
+         "unit": "reps",
+         "setWord": "Set",
+         "note": "Hold a quarter squat for 3 s, then jump max"
         },
         {
          "name": "Weighted pistol",
@@ -19347,7 +19405,7 @@
        },
        "exercises": [
         {
-         "name": "Depth jump from raised box",
+         "name": "Tuck jump into max jump",
          "do": "4×4",
          "cat": "jump",
          "restSec": 120,
@@ -19356,18 +19414,21 @@
          "reps": 4,
          "perSide": false,
          "unit": "reps",
-         "setWord": "Set"
+         "setWord": "Set",
+         "note": "Land the tuck jump and rebound into a max jump at once"
         },
         {
-         "name": "Isometric squat on strap, then box jumps",
-         "do": "3 rounds of 1 push + 3 jumps",
-         "cat": "contrast",
-         "restSec": 180,
-         "kind": "contrast",
-         "rounds": 3,
-         "jumps": 3,
-         "pushSec": 5,
-         "note": "5 s max push"
+         "name": "Pause jump",
+         "do": "3×3",
+         "cat": "jump",
+         "restSec": 120,
+         "kind": "sets",
+         "sets": 3,
+         "reps": 3,
+         "perSide": false,
+         "unit": "reps",
+         "setWord": "Set",
+         "note": "Hold a quarter squat for 3 s, then jump max"
         },
         {
          "name": "Weighted pistol",
@@ -20179,7 +20240,7 @@
        },
        "exercises": [
         {
-         "name": "Depth jump from raised box",
+         "name": "Tuck jump into max jump",
          "do": "2×4",
          "cat": "jump",
          "restSec": 120,
@@ -20188,18 +20249,21 @@
          "reps": 4,
          "perSide": false,
          "unit": "reps",
-         "setWord": "Set"
+         "setWord": "Set",
+         "note": "Land the tuck jump and rebound into a max jump at once"
         },
         {
-         "name": "Isometric squat on strap, then box jumps",
-         "do": "2 rounds of 1 push + 3 jumps",
-         "cat": "contrast",
-         "restSec": 180,
-         "kind": "contrast",
-         "rounds": 2,
-         "jumps": 3,
-         "pushSec": 5,
-         "note": "5 s max push"
+         "name": "Pause jump",
+         "do": "2×3",
+         "cat": "jump",
+         "restSec": 120,
+         "kind": "sets",
+         "sets": 2,
+         "reps": 3,
+         "perSide": false,
+         "unit": "reps",
+         "setWord": "Set",
+         "note": "Hold a quarter squat for 3 s, then jump max"
         },
         {
          "name": "Weighted pistol",

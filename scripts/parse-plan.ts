@@ -128,6 +128,8 @@ function parseRest(text: string): Record<RestCat, number> {
     // rounds so there is time to reset the position.
     if (/flex/.test(what)) rest.flex = Math.max(sec, FLEX_REST);
   }
+  // Contrast rounds (strap push + box jumps) left the plan; the rule may leave them out.
+  rest.contrast ??= rest.strength;
   for (const k of ['jump', 'strength', 'contrast', 'trick', 'flex'] as RestCat[]) {
     if (rest[k] === undefined) fail(`Rest rule is missing "${k}"`);
   }
